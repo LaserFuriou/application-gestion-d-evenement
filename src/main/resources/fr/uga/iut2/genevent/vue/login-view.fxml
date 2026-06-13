@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane prefHeight="400" prefWidth="400" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles.css">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10" styleClass="header-bar">
+            <children>
+                <ImageView fx:id="logoImageView" fitHeight="40" fitWidth="40" preserveRatio="true" styleClass="logo-glow">
+                    <image>
+                        <Image url="@../../../../../images/logo.png" />
+                    </image>
+                </ImageView>
+                <Region HBox.hgrow="ALWAYS" />
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <StackPane prefHeight="350" prefWidth="400">
+            <children>
+                <VBox alignment="CENTER" spacing="15" styleClass="center-container">
+                    <VBox.margin>
+                        <Insets bottom="20" left="40" right="40" top="20" />
+                    </VBox.margin>
+                    <children>
+                        <TextField fx:id="loginField" maxWidth="250" onInputMethodTextChanged="#validateTextLoginField" onKeyPressed="#validateTextLoginField" onKeyReleased="#validateTextLoginField" onKeyTyped="#validateTextLoginField" promptText="Login" />
+                        <PasswordField fx:id="mdpField" maxWidth="250" onKeyPressed="#onMdpPressed" onKeyReleased="#onMdpPressed" onKeyTyped="#onMdpPressed" promptText="Mot de passe" />
+                        <Button fx:id="loginOublieField" maxWidth="177.0" onAction="#onLoginOublieAction" prefHeight="29.0" prefWidth="177.0" text="Login oublié ?" styleClass="button-forgot" />
+                        <Button fx:id="mdpOublieField" maxWidth="177.0" onAction="#onMotDePasseOublieAction" prefHeight="29.0" prefWidth="177.0" text="Mot de passe oublié ?" styleClass="button-forgot" />
+                        <Button fx:id="btnContinuer" mnemonicParsing="false" onAction="#onContinuerButtonAction" text="Continuer" styleClass="main-buttons" />
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+    </center>
+</BorderPane>

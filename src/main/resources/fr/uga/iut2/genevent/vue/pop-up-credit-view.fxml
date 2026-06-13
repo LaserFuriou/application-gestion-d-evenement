@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefHeight="300" prefWidth="400" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+       <VBox alignment="CENTER" spacing="20">
+           <StackPane.margin>
+               <Insets bottom="40" left="60" right="60" top="40" />
+           </StackPane.margin>
+          <children>
+            <VBox spacing="5">
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-text-fill: #7a8a92;" text="CATEGORIE" />
+                  <ChoiceBox fx:id="categorieChoiceBox" prefHeight="25.0" prefWidth="281.0" />
+                  <Label fx:id="erreurCategorieLabel1" style="-fx-font-size: 1px;" />
+               </children>
+            </VBox>
+      
+              <!-- Champ MONTANT -->
+              <VBox spacing="5">
+         <children>
+                     <Label style="-fx-font-weight: bold; -fx-text-fill: #7a8a92;" text="MONTANT" />
+                     <TextField fx:id="montantField" promptText="exemple : 10" />
+                  <Label fx:id="erreurMontantLabel" style="-fx-font-size: 1px;" />
+         </children>
+              </VBox>
+
+              <HBox alignment="CENTER">
+                  <HBox.margin>
+                      <Insets top="20" />
+                  </HBox.margin>
+         <children>
+                     <Button fx:id="submitButton" onAction="#bouttonEnregistrerPopUpCredit" style="-fx-background-color: #8a9aa2; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20;" text="Enregistrer" />
+         </children>
+              </HBox>
+          </children>
+   
+       </VBox>
+   </children>
+</StackPane>
