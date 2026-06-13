@@ -1,0 +1,290 @@
+.event-box {
+    -fx-border-color: gray;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-background-color: #f9f9f9;
+}
+
+.menu-button-no-arrow .arrow-button {
+    -fx-shape: "";
+}
+
+.menu-button-no-arrow .arrow {
+    -fx-shape: "";
+    -fx-scale-shape: false;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-min-width: 0;
+    -fx-pref-width: 0;
+    -fx-max-width: 0;
+}
+
+
+.main-buttons {
+    -fx-background-color: linear-gradient(to bottom, #00CC66, #00994D);
+    -fx-text-fill: #FFFFFF;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14 28;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.3), 10, 0, 0, 2);
+}
+
+.main-buttons:hover {
+    -fx-background-color: linear-gradient(to bottom, #00CC55, #00AA44);
+    -fx-effect: dropshadow(gaussian, rgba(0,204,85,0.4), 12, 0, 0, 3);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.main-buttons:pressed {
+    -fx-background-color: linear-gradient(to bottom, #008833, #006622);
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 3, 0, 0, 1);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+/* ===== PALETTE VERTE SUR FOND BLANC ===== */
+/*
+   Palette verte adaptée au fond blanc:
+   - Vert principal: #00AA44 (vert plus foncé pour contraste sur blanc)
+   - Vert accent: #00CC55 (pour les survols)
+   - Fond blanc: #FFFFFF
+   - Texte: #1A1A1A (noir pour lisibilité)
+*/
+
+/* ===== STYLES GLOBAUX ===== */
+.root {
+    -fx-background-color: #FFFFFF;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== HEADER BAR ===== */
+.header-bar {
+    -fx-background-color: linear-gradient(to right, #00AA44, #00CC55);
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.3), 15, 0, 0, 3);
+}
+
+/* ===== CONTENEUR CENTRAL ===== */
+.center-container {
+    -fx-background-color: #F8F9FA;
+    -fx-background-radius: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 25, 0, 0, 5);
+    -fx-border-color: #00AA44;
+    -fx-border-width: 2;
+    -fx-border-radius: 0;
+}
+
+/* ===== CHAMPS DE SAISIE ===== */
+.text-field, .password-field {
+
+    -fx-text-fill: #1A1A1A;
+    -fx-prompt-text-fill: #6B7280;
+    -fx-border-color: #D1D5DB;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12 16;
+    -fx-font-size: 14px;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #00AA44;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.3), 8, 0, 0, 0);
+}
+
+.text-field:hover, .password-field:hover {
+    -fx-border-color: #00CC55;
+    -fx-background-color: #F9FAFB;
+}
+
+.button-forgot {
+    -fx-background-color: transparent;
+    -fx-text-fill: #00AA44;
+    -fx-border-color: #00AA44;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 18;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-font-weight: 500;
+}
+
+.button-forgot:hover {
+    -fx-background-color: rgba(0,170,68,0.1);
+    -fx-text-fill: #00CC55;
+    -fx-border-color: #00CC55;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.2), 6, 0, 0, 0);
+}
+
+.button-forgot:pressed {
+    -fx-background-color: rgba(0,170,68,0.15);
+    -fx-text-fill: #008833;
+}
+
+
+
+.logo-glow {
+    -fx-background-color: rgba(0,170,68,0.1);
+    -fx-background-radius: 22;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.15), 6, 0, 0, 0);
+}
+
+.text-field, .password-field, .button-forgot, .button-main {
+    -fx-transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+.high-contrast .text-field,
+.high-contrast .password-field {
+    -fx-text-fill: #000000;
+    -fx-border-width: 2;
+}
+
+/* Style pour focus clavier (accessibilité) */
+.text-field:focused, .password-field:focused,
+.button-forgot:focused, .button-main:focused {
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.5), 12, 0, 0, 0),
+                innershadow(gaussian, rgba(0,170,68,0.1), 2, 0, 0, 0);
+}
+
+/* Effet de pulsation subtile pour le bouton principal */
+@keyframes pulse {
+    0% { -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.3), 10, 0, 0, 2); }
+    50% { -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.4), 12, 0, 0, 3); }
+    100% { -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.3), 10, 0, 0, 2); }
+}
+
+/* ===== STYLES SPÉCIFIQUES AU THÈME CLAIR ===== */
+
+/* Amélioration de la lisibilité sur fond blanc */
+.text-field, .password-field {
+    -fx-font-weight: 400;
+}
+
+/* Contraste renforcé pour les bordures */
+.center-container {
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.1), 20, 0, 0, 3),
+                dropshadow(gaussian, rgba(0,0,0,0.1), 15, 0, 0, 2);
+}
+
+/* Ombres plus douces adaptées au fond blanc */
+.button-main {
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.25), 8, 0, 0, 2);
+}
+
+.button-forgot:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.15), 4, 0, 0, 0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 450px) {
+    .text-field, .password-field {
+        -fx-font-size: 13px;
+        -fx-padding: 10 14;
+    }
+
+    .button-forgot {
+        -fx-font-size: 12px;
+        -fx-padding: 8 16;
+    }
+
+    .button-main {
+        -fx-font-size: 14px;
+        -fx-padding: 12 24;
+    }
+}
+
+.center-container {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #00AA44;
+    -fx-border-width: 3;
+}
+
+.text-field, .password-field {
+    -fx-border-color: #00AA44;
+    -fx-border-width: 2;
+}
+
+.list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #00AA44;  /* Bordure verte */
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,170,68,0.15), 6, 0, 0, 0);
+}
+
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 12 16;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-text-fill: #1A1A1A;
+    -fx-font-size: 14px;
+}
+
+.list-view .list-cell:filled:hover {
+    -fx-background-color: rgba(0,170,68,0.1);
+    -fx-border-color: rgba(0,170,68,0.2);
+}
+
+.list-view .list-cell:filled:selected {
+    -fx-background-color: rgba(0,170,68,0.2);
+    -fx-text-fill: #008833;
+    -fx-font-weight: 500;
+}
+
+
+/* Pour enlever l’arrondi sur le DatePicker */
+.date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #00AA44;
+    -fx-border-width: 2;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+    -fx-font-size: 14px;
+}
+
+/* Pour enlever l’arrondi sur le champ interne du DatePicker */
+.date-picker > .text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-padding: 6 10;
+    -fx-font-size: 14px;
+    -fx-effect: none;
+}
+
+/* Pour le bouton "flèche" */
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0 8;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: #00AA44;
+    -fx-shape: "M 0 0 L 4 4 L 8 0 Z";
+    -fx-padding: 3;
+}
+
+
+.scroll-pane {
+    -fx-border-color: #00AA44;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 5;
+}
